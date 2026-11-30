@@ -1,4 +1,4 @@
-# NeuroScan PRO
+﻿# NeuroScan PRO
 
 Streamlit app that trains and runs an Attention U-Net (PyTorch) to segment lower-grade glioma on brain MRI slices from the Kaggle LGG dataset.
 
@@ -6,7 +6,7 @@ Streamlit app that trains and runs an Attention U-Net (PyTorch) to segment lower
 
 **Status:** Prototype / portfolio project (single-file app, Arabic UI).
 
-Live demo: DEMO_URL_PLACEHOLDER
+Live demo: https://github.com/khalaf780/neuroscan-pro
 
 > This is a local Streamlit + PyTorch app that needs the dataset (and optionally a trained checkpoint) on disk, so the "demo" is to run it locally (see [Getting started](#getting-started)) unless it is deployed somewhere with the data available.
 
@@ -83,7 +83,7 @@ neuroscan-pro/
 Requirements: Python 3.10+ (Windows PowerShell commands shown).
 
 ```powershell
-git clone https://github.com/<your-username>/neuroscan-pro.git
+git clone https://github.com/khalaf780/neuroscan-pro.git
 cd neuroscan-pro
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
